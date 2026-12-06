@@ -1777,13 +1777,13 @@ def api_password_reset_request():
         reset_url = f"{APP_BASE_URL}/reset-password?token={token}"
         body = f"""
         <html><body style="font-family:'Trebuchet MS',sans-serif;color:#2B2B2B;max-width:480px;margin:auto;padding:24px">
-          <img src="{APP_BASE_URL}/static/VTV_logo.jpg" alt="ViaggiaTreno Virtual" style="max-width:140px;margin-bottom:20px">
+          <img src="{APP_BASE_URL}/static/VTV_logo.jpg" alt="BinarioZero Studio Virtual" style="max-width:140px;margin-bottom:20px">
           <h2 style="font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#CE1B26;margin-bottom:12px">
             Recupero Password
           </h2>
           <p style="font-size:13px;line-height:1.7;margin-bottom:16px">
             Ciao <strong>{user["username"]}</strong>,<br>
-            hai richiesto il reset della password per il tuo account ViaggiaTreno Virtual.<br>
+            hai richiesto il reset della password per il tuo account BinarioZero Studio Virtual.<br>
             Clicca il pulsante qui sotto per impostare una nuova password.
             Il link è valido per <strong>2 ore</strong>.
           </p>
@@ -1798,10 +1798,10 @@ def api_password_reset_request():
             Link diretto: <a href="{reset_url}" style="color:#CE1B26">{reset_url}</a>
           </p>
           <hr style="border:none;border-top:1px solid #eee;margin:24px 0">
-          <p style="font-size:10px;color:#aaa">ViaggiaTreno Virtual — TSH Studio Repaint</p>
+          <p style="font-size:10px;color:#aaa">BinarioZero Studio Virtual — TSH Studio Repaint</p>
         </body></html>
         """
-        send_email(email, "ViaggiaTreno Virtual — Recupero password", body)
+        send_email(email, "BinarioZero Studio Virtual — Recupero password", body)
         logger.info("Reset password richiesto per user_id=%s", user["id"])
 
     # Risposta sempre identica (non rivela se l'email è registrata)
